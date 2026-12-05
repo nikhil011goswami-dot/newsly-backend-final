@@ -77,7 +77,7 @@ async function bootstrap(): Promise<void> {
     });
   }
 
-  await app.listen(port);
+  await app.listen(port, '127.0.0.1');
   console.log(`🚀 Newsly API running on http://localhost:${port}/api`);
   console.log(`📖 Swagger docs: http://localhost:${port}/api/docs`);
 }
